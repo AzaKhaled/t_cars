@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "348331016051",
+    "project_id": "t-cars-cfd86",
+    "storage_bucket": "t-cars-cfd86.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:348331016051:android:0e06cee143b52d970fcf06",
+        "android_client_info": {
+          "package_name": "com.example.t_cars"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcnx3DtornNeYtBPnMKA5V1G3xPYJ3fnU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
